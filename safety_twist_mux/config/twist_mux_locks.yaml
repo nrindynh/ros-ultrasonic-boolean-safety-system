@@ -1,0 +1,5 @@
+locks:
+  - name    : a02_ultrasound_allstop
+    topic   : /a02/allstop       # std_msgs/Bool from your Arduino
+    timeout : 0.0                # 0 = no watchdog, just use the Bool
+    priority: 255                # higher than any topic priority
